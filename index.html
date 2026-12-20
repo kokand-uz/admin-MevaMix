@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MEVA MIX — Boşqaruv</title><link rel="icon" href="assets/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js"}}</script></head><body>
+<canvas id="bg"></canvas>
+<section id="login" class="panel"><img src="assets/logo.png" class="logo" alt="MEVA MIX"><form id="lf"><input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Parol" required><button class="btn">Kirish</button><small id="lerr"></small></form></section>
+<main id="app" hidden>
+<header class="panel"><img src="assets/logo.png" class="logo" alt="MEVA MIX"><div><button id="new" class="btn">+ Yangi mahsulot</button> <button id="out" class="ghost">Çiqiş</button></div></header>
+<div id="stats"></div>
+<div id="list" class="panel"></div></main>
+<dialog id="dlg"><form id="pf"><h3 id="ft">Yangi mahsulot</h3>
+<input name="name" placeholder="Nomi" required><textarea name="description" placeholder="Tavsif" rows="2"></textarea>
+<input name="price" type="number" min="0" step="100" placeholder="Narx (söm)" required>
+<select name="category"><option>Mevalar</option><option>Şirinliklar</option><option>İçimliklar</option><option>Savatlar</option></select>
+<select name="status"><option value="available">Mavjud</option><option value="soldout">Tugagan</option><option value="unavailable">Sotuvda yöq</option></select>
+<label class="chk"><input type="checkbox" name="is_new"> Yangi (belgi)</label>
+<label>Rasm: <input type="file" name="image" accept="image/*"></label>
+<button type="button" id="add3d" class="btn">ADD 3D MODEL</button>
+<div id="dz" hidden><label class="drop">Modelni şu yerga taşlang yoki tanlang (.glb / .gltf)<input type="file" id="mf" accept=".glb,.gltf" hidden></label><div id="pv"></div></div>
+<div class="acts"><button class="btn" id="save">Saqlash</button><button type="button" id="cx" class="ghost">Bekor qilish</button></div><small id="ferr"></small></form></dialog>
+<script type="module" src="admin.js"></script></body></html>
